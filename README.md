@@ -1,5 +1,7 @@
 # Control de LED con ESP32 y WebServer
 
+> *An ESP32 connects to Wi-Fi and serves a web page with a button to turn an LED on and off; the page shows the current state of the LED. Documentation in Spanish.*
+
 ## Descripción
 Proyecto que permite encender y apagar un LED conectado a un ESP32 desde una página web. 
 La página muestra el estado actual del LED y cambia de color según esté encendido o apagado.
